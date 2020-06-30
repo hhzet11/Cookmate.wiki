@@ -10,4 +10,5 @@ Cook Mate
 --------------------------------------------------------------------------------
 
 **Project Description**
-> 
+> Will be your cooking friend!
+>
