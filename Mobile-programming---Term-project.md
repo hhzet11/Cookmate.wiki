@@ -11,4 +11,10 @@ Cook Mate
 
 **Project Description**
 > Will be your cooking friend!
->
+Recommend recipes, check ingredients in my fridge, match recipes that can be made from ingredients in my refrigerator
+Are you not enjoying cooking because you are following the recipe alone?
+Our app uses voice recognition and voice extraction to cook together like talking to a friend!
+
+-------------------------------------------------------------------------------
+**Demo Video**
+> https://www.youtube.com/watch?v=7U0PHDaq3o8&feature=youtu.be
