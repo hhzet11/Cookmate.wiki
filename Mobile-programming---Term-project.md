@@ -18,3 +18,7 @@ Cook Mate
 -------------------------------------------------------------------------------
 **Demo Video**
 > https://www.youtube.com/watch?v=7U0PHDaq3o8&feature=youtu.be
+
+----------------------------------------------------------------------------
+**Screen Shot**
+>![Screenshot_1593499249](https://user-images.githubusercontent.com/57340671/86104468-0747f200-baf9-11ea-9052-f8fdbdb32fe5.png)
