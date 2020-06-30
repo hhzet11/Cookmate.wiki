@@ -21,5 +21,5 @@ Cook Mate
 
 ----------------------------------------------------------------------------
 **Screen Shot**
-> Main home
+> Main home   
 ![Screenshot_15934992491](https://user-images.githubusercontent.com/57340671/86104846-8d643880-baf9-11ea-90fc-8b59aae5e9ce.png)
